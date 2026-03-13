@@ -1,0 +1,56 @@
+
+--- pslist ---
+0x859b6630 wuauclt.exe            2280    844      3       88      1      0 2014-02-03 12:14:02 UTC+0000                                 
+0x84524030 audiodg.exe            3936    752      4      127      0      0 2014-02-03 12:20:49 UTC+0000                                 
+0x85659af0 cmd.exe                3656   3220      1       19      1      0 2014-02-03 12:27:17 UTC+0000                                 
+0x84535d40 cmd.exe                1128   3220      1       19      1      0 2014-02-03 12:27:17 UTC+0000                                 
+0x85a72188 conhost.exe            2752    380      2       47      1      0 2014-02-03 12:27:17 UTC+0000                                 
+0x8459d9a0 conhost.exe            2088    380      2       46      1      0 2014-02-03 12:27:17 UTC+0000                                 
+0x84536030 runddl32.exe           1524   3220     10      161      1      0 2014-02-03 12:27:18 UTC+0000                                 
+0x84506480 notepad.exe            1896   1524      2       57      1      0 2014-02-03 12:27:18 UTC+0000                                 
+0x84a70440 DumpIt.exe             3060   2052      5       38      1      0 2014-02-03 12:31:34 UTC+0000                                 
+0x85a04570 conhost.exe            2272    380      2       49      1      0 2014-02-03 12:31:34 UTC+0000                                 
+
+
+--- malfind ---
+0x001c002e 8b4354           MOV EAX, [EBX+0x54]
+0x001c0031 50               PUSH EAX
+0x001c0032 8b4338           MOV EAX, [EBX+0x38]
+0x001c0035 50               PUSH EAX
+0x001c0036 ff13             CALL DWORD [EBX]
+0x001c0038 50               PUSH EAX
+0x001c0039 ff5304           CALL DWORD [EBX+0x4]
+0x001c003c 894314           MOV [EBX+0x14], EAX
+0x001c003f 8b               DB 0x8b
+
+
+
+--- dlllist ---
+0x752b0000   0x15c000     0xffff C:\Windows\system32\ole32.dll
+0x75a90000    0xa2000     0xffff C:\Windows\system32\RPCRT4.dll
+0x75830000    0x8f000     0xffff C:\Windows\system32\OLEAUT32.dll
+0x73b00000    0x40000        0x3 C:\Windows\system32\uxtheme.dll
+0x72fe0000    0x13000        0x1 C:\Windows\system32\dwmapi.dll
+0x75410000    0xa0000        0x1 C:\Windows\system32\ADVAPI32.dll
+0x75290000    0x19000        0x4 C:\Windows\SYSTEM32\sechost.dll
+0x73d80000   0x19e000        0x1 C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.DLL
+0x76f90000    0x57000        0x1 C:\Windows\system32\SHLWAPI.dll
+0x74d50000     0xc000        0x1 C:\Windows\system32\CRYPTBASE.dll
+
+
+[CNN] Malicious (0.68)
+[LSTM] Malicious (0.51)
+
+--- Evaluation Summary ---
+
+===== CNN Evaluation =====
+           1: precision=1.00  recall=1.00  f1-score=1.00  support=2.00
+   macro avg: precision=1.00  recall=1.00  f1-score=1.00  support=2.00
+weighted avg: precision=1.00  recall=1.00  f1-score=1.00  support=2.00
+
+===== LSTM Evaluation =====
+           0: precision=0.00  recall=0.00  f1-score=0.00  support=1.00
+           1: precision=0.50  recall=1.00  f1-score=0.67  support=1.00
+   macro avg: precision=0.25  recall=0.50  f1-score=0.33  support=2.00
+weighted avg: precision=0.25  recall=0.50  f1-score=0.33  support=2.00
+

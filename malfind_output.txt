@@ -1,0 +1,1009 @@
+Volatility Foundation Volatility Framework 2.6
+Process: svchost.exe Pid: 2644 Address: 0x2b50000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 128, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x02b50000  08 00 42 00 00 00 00 05 8b 45 14 89 c2 8b 45 10   ..B......E....E.
+0x02b50010  8b 08 8b 40 04 89 0a 89 42 04 8b 45 14 81 00 88   ...@....B..E....
+0x02b50020  00 00 00 8d 45 08 89 c2 8b 45 14 8b 08 89 0a 8b   ....E....E......
+0x02b50030  45 14 89 c2 8b 45 08 8b 00 89 02 c7 42 04 00 00   E....E......B...
+
+0x02b50000 0800             OR [EAX], AL
+0x02b50002 42               INC EDX
+0x02b50003 0000             ADD [EAX], AL
+0x02b50005 0000             ADD [EAX], AL
+0x02b50007 058b451489       ADD EAX, 0x8914458b
+0x02b5000c c28b45           RET 0x458b
+0x02b5000f 108b088b4004     ADC [EBX+0x4408b08], CL
+0x02b50015 890a             MOV [EDX], ECX
+0x02b50017 894204           MOV [EDX+0x4], EAX
+0x02b5001a 8b4514           MOV EAX, [EBP+0x14]
+0x02b5001d 810088000000     ADD DWORD [EAX], 0x88
+0x02b50023 8d4508           LEA EAX, [EBP+0x8]
+0x02b50026 89c2             MOV EDX, EAX
+0x02b50028 8b4514           MOV EAX, [EBP+0x14]
+0x02b5002b 8b08             MOV ECX, [EAX]
+0x02b5002d 890a             MOV [EDX], ECX
+0x02b5002f 8b4514           MOV EAX, [EBP+0x14]
+0x02b50032 89c2             MOV EDX, EAX
+0x02b50034 8b4508           MOV EAX, [EBP+0x8]
+0x02b50037 8b00             MOV EAX, [EAX]
+0x02b50039 8902             MOV [EDX], EAX
+0x02b5003b c7               DB 0xc7
+0x02b5003c 42               INC EDX
+0x02b5003d 0400             ADD AL, 0x0
+0x02b5003f 00               DB 0x0
+
+Process: svchost.exe Pid: 2644 Address: 0x2bd0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 256, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x02bd0000  09 00 38 00 09 00 01 05 8b 55 18 8b 4d 54 8d 54   ..8......U..MT.T
+0x02bd0010  0a fc b9 04 00 1a 00 ff 95 48 37 00 00 8b 4d 1c   .........H7...M.
+0x02bd0020  89 08 81 45 18 fc ff ff ff 8d 45 1c 8b 4d 18 89   ...E......E..M..
+0x02bd0030  08 81 6d 18 98 02 00 00 9f 0f 90 c0 66 89 45 38   ..m.........f.E8
+
+0x02bd0000 0900             OR [EAX], EAX
+0x02bd0002 3800             CMP [EAX], AL
+0x02bd0004 0900             OR [EAX], EAX
+0x02bd0006 01058b55188b     ADD [0x8b18558b], EAX
+0x02bd000c 4d               DEC EBP
+0x02bd000d 54               PUSH ESP
+0x02bd000e 8d540afc         LEA EDX, [EDX+ECX-0x4]
+0x02bd0012 b904001a00       MOV ECX, 0x1a0004
+0x02bd0017 ff9548370000     CALL DWORD [EBP+0x3748]
+0x02bd001d 8b4d1c           MOV ECX, [EBP+0x1c]
+0x02bd0020 8908             MOV [EAX], ECX
+0x02bd0022 814518fcffffff   ADD DWORD [EBP+0x18], 0xfffffffc
+0x02bd0029 8d451c           LEA EAX, [EBP+0x1c]
+0x02bd002c 8b4d18           MOV ECX, [EBP+0x18]
+0x02bd002f 8908             MOV [EAX], ECX
+0x02bd0031 816d1898020000   SUB DWORD [EBP+0x18], 0x298
+0x02bd0038 9f               LAHF
+0x02bd0039 0f90c0           SETO AL
+0x02bd003c 66894538         MOV [EBP+0x38], AX
+
+Process: explorer.exe Pid: 2052 Address: 0x26f0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x026f0000  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x026f0010  00 00 6f 02 00 00 00 00 00 00 00 00 00 00 00 00   ..o.............
+0x026f0020  10 00 6f 02 00 00 00 00 00 00 00 00 00 00 00 00   ..o.............
+0x026f0030  20 00 6f 02 00 00 00 00 00 00 00 00 00 00 00 00   ..o.............
+
+0x026f0000 0000             ADD [EAX], AL
+0x026f0002 0000             ADD [EAX], AL
+0x026f0004 0000             ADD [EAX], AL
+0x026f0006 0000             ADD [EAX], AL
+0x026f0008 0000             ADD [EAX], AL
+0x026f000a 0000             ADD [EAX], AL
+0x026f000c 0000             ADD [EAX], AL
+0x026f000e 0000             ADD [EAX], AL
+0x026f0010 0000             ADD [EAX], AL
+0x026f0012 6f               OUTS DX, DWORD [ESI]
+0x026f0013 0200             ADD AL, [EAX]
+0x026f0015 0000             ADD [EAX], AL
+0x026f0017 0000             ADD [EAX], AL
+0x026f0019 0000             ADD [EAX], AL
+0x026f001b 0000             ADD [EAX], AL
+0x026f001d 0000             ADD [EAX], AL
+0x026f001f 0010             ADD [EAX], DL
+0x026f0021 006f02           ADD [EDI+0x2], CH
+0x026f0024 0000             ADD [EAX], AL
+0x026f0026 0000             ADD [EAX], AL
+0x026f0028 0000             ADD [EAX], AL
+0x026f002a 0000             ADD [EAX], AL
+0x026f002c 0000             ADD [EAX], AL
+0x026f002e 0000             ADD [EAX], AL
+0x026f0030 2000             AND [EAX], AL
+0x026f0032 6f               OUTS DX, DWORD [ESI]
+0x026f0033 0200             ADD AL, [EAX]
+0x026f0035 0000             ADD [EAX], AL
+0x026f0037 0000             ADD [EAX], AL
+0x026f0039 0000             ADD [EAX], AL
+0x026f003b 0000             ADD [EAX], AL
+0x026f003d 0000             ADD [EAX], AL
+0x026f003f 00               DB 0x0
+
+Process: explorer.exe Pid: 2052 Address: 0x3710000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 2, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x03710000  b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64   ...p...l...h...d
+0x03710010  b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54   ...`...\...X...T
+0x03710020  b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44   ...P...L...H...D
+0x03710030  b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34   ...@...<...8...4
+
+0x03710000 b000             MOV AL, 0x0
+0x03710002 eb70             JMP 0x3710074
+0x03710004 b001             MOV AL, 0x1
+0x03710006 eb6c             JMP 0x3710074
+0x03710008 b002             MOV AL, 0x2
+0x0371000a eb68             JMP 0x3710074
+0x0371000c b003             MOV AL, 0x3
+0x0371000e eb64             JMP 0x3710074
+0x03710010 b004             MOV AL, 0x4
+0x03710012 eb60             JMP 0x3710074
+0x03710014 b005             MOV AL, 0x5
+0x03710016 eb5c             JMP 0x3710074
+0x03710018 b006             MOV AL, 0x6
+0x0371001a eb58             JMP 0x3710074
+0x0371001c b007             MOV AL, 0x7
+0x0371001e eb54             JMP 0x3710074
+0x03710020 b008             MOV AL, 0x8
+0x03710022 eb50             JMP 0x3710074
+0x03710024 b009             MOV AL, 0x9
+0x03710026 eb4c             JMP 0x3710074
+0x03710028 b00a             MOV AL, 0xa
+0x0371002a eb48             JMP 0x3710074
+0x0371002c b00b             MOV AL, 0xb
+0x0371002e eb44             JMP 0x3710074
+0x03710030 b00c             MOV AL, 0xc
+0x03710032 eb40             JMP 0x3710074
+0x03710034 b00d             MOV AL, 0xd
+0x03710036 eb3c             JMP 0x3710074
+0x03710038 b00e             MOV AL, 0xe
+0x0371003a eb38             JMP 0x3710074
+0x0371003c b00f             MOV AL, 0xf
+0x0371003e eb34             JMP 0x3710074
+
+Process: runddl32.exe Pid: 1524 Address: 0x220000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00220000  00 00 00 00 59 e9 52 10 20 00 e8 f5 ff ff ff 00   ....Y.R.........
+0x00220010  00 00 00 00 00 00 00 e8 e8 ff ff ff 0a 00 22 00   ..............".
+0x00220020  00 00 00 00 e8 db ff ff ff 17 00 22 00 00 00 00   ..........."....
+0x00220030  00 e8 ce ff ff ff 24 00 22 00 00 00 00 00 e8 c1   ......$.".......
+
+0x00220000 0000             ADD [EAX], AL
+0x00220002 0000             ADD [EAX], AL
+0x00220004 59               POP ECX
+0x00220005 e952102000       JMP 0x42105c
+0x0022000a e8f5ffffff       CALL 0x220004
+0x0022000f 0000             ADD [EAX], AL
+0x00220011 0000             ADD [EAX], AL
+0x00220013 0000             ADD [EAX], AL
+0x00220015 0000             ADD [EAX], AL
+0x00220017 e8e8ffffff       CALL 0x220004
+0x0022001c 0a00             OR AL, [EAX]
+0x0022001e 2200             AND AL, [EAX]
+0x00220020 0000             ADD [EAX], AL
+0x00220022 0000             ADD [EAX], AL
+0x00220024 e8dbffffff       CALL 0x220004
+0x00220029 17               POP SS
+0x0022002a 0022             ADD [EDX], AH
+0x0022002c 0000             ADD [EAX], AL
+0x0022002e 0000             ADD [EAX], AL
+0x00220030 00e8             ADD AL, CH
+0x00220032 ce               INTO
+0x00220033 ff               DB 0xff
+0x00220034 ff               DB 0xff
+0x00220035 ff2400           JMP DWORD [EAX+EAX]
+0x00220038 2200             AND AL, [EAX]
+0x0022003a 0000             ADD [EAX], AL
+0x0022003c 0000             ADD [EAX], AL
+0x0022003e e8               DB 0xe8
+0x0022003f c1               DB 0xc1
+
+Process: notepad.exe Pid: 1896 Address: 0x1b0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x001b0000  55 dc c6 75 84 cc c6 75 11 ea ba 75 66 c2 c6 75   U..u...u...uf..u
+0x001b0010  d0 cd c6 75 82 20 c2 75 b0 c2 c6 75 e0 c3 c6 75   ...u...u...u...u
+0x001b0020  08 f6 de 76 e7 54 c6 75 05 2c c6 75 58 e8 c6 75   ...v.T.u.,.uX..u
+0x001b0030  3d 61 c7 75 c4 d7 c6 75 00 00 0a 00 00 00 0b 00   =a.u...u........
+
+0x001b0000 55               PUSH EBP
+0x001b0001 dcc6             FADD ST6, ST0
+0x001b0003 7584             JNZ 0x1aff89
+0x001b0005 cc               INT 3
+0x001b0006 c6               DB 0xc6
+0x001b0007 7511             JNZ 0x1b001a
+0x001b0009 eaba7566c2c675   JMP FAR 0x75c6:0xc26675ba
+0x001b0010 d0cd             ROR CH, 0x1
+0x001b0012 c6               DB 0xc6
+0x001b0013 7582             JNZ 0x1aff97
+0x001b0015 20c2             AND DL, AL
+0x001b0017 75b0             JNZ 0x1affc9
+0x001b0019 c2c675           RET 0x75c6
+0x001b001c e0c3             LOOPNZ 0x1affe1
+0x001b001e c6               DB 0xc6
+0x001b001f 7508             JNZ 0x1b0029
+0x001b0021 f6de             NEG DH
+0x001b0023 76e7             JBE 0x1b000c
+0x001b0025 54               PUSH ESP
+0x001b0026 c6               DB 0xc6
+0x001b0027 7505             JNZ 0x1b002e
+0x001b0029 2cc6             SUB AL, 0xc6
+0x001b002b 7558             JNZ 0x1b0085
+0x001b002d e8c6753d61       CALL 0x615875f8
+0x001b0032 c7               DB 0xc7
+0x001b0033 75c4             JNZ 0x1afff9
+0x001b0035 d7               XLAT BYTE [EBX+AL]
+0x001b0036 c6               DB 0xc6
+0x001b0037 7500             JNZ 0x1b0039
+0x001b0039 000a             ADD [EDX], CL
+0x001b003b 0000             ADD [EAX], AL
+0x001b003d 000b             ADD [EBX], CL
+0x001b003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0xf0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x000f0000  47 65 74 4c 61 73 74 45 72 72 6f 72 00 00 00 00   GetLastError....
+0x000f0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000f0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000f0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x000f0000 47               INC EDI
+0x000f0001 65744c           JZ 0xf0050
+0x000f0004 61               POPA
+0x000f0005 7374             JAE 0xf007b
+0x000f0007 45               INC EBP
+0x000f0008 7272             JB 0xf007c
+0x000f000a 6f               OUTS DX, DWORD [ESI]
+0x000f000b 7200             JB 0xf000d
+0x000f000d 0000             ADD [EAX], AL
+0x000f000f 0000             ADD [EAX], AL
+0x000f0011 0000             ADD [EAX], AL
+0x000f0013 0000             ADD [EAX], AL
+0x000f0015 0000             ADD [EAX], AL
+0x000f0017 0000             ADD [EAX], AL
+0x000f0019 0000             ADD [EAX], AL
+0x000f001b 0000             ADD [EAX], AL
+0x000f001d 0000             ADD [EAX], AL
+0x000f001f 0000             ADD [EAX], AL
+0x000f0021 0000             ADD [EAX], AL
+0x000f0023 0000             ADD [EAX], AL
+0x000f0025 0000             ADD [EAX], AL
+0x000f0027 0000             ADD [EAX], AL
+0x000f0029 0000             ADD [EAX], AL
+0x000f002b 0000             ADD [EAX], AL
+0x000f002d 0000             ADD [EAX], AL
+0x000f002f 0000             ADD [EAX], AL
+0x000f0031 0000             ADD [EAX], AL
+0x000f0033 0000             ADD [EAX], AL
+0x000f0035 0000             ADD [EAX], AL
+0x000f0037 0000             ADD [EAX], AL
+0x000f0039 0000             ADD [EAX], AL
+0x000f003b 0000             ADD [EAX], AL
+0x000f003d 0000             ADD [EAX], AL
+0x000f003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0xb0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x000b0000  75 73 65 72 33 32 2e 64 6c 6c 00 00 00 00 00 00   user32.dll......
+0x000b0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000b0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000b0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x000b0000 7573             JNZ 0xb0075
+0x000b0002 657233           JB 0xb0038
+0x000b0005 322e             XOR CH, [ESI]
+0x000b0007 646c             INS BYTE [ES:EDI], DX
+0x000b0009 6c               INS BYTE [ES:EDI], DX
+0x000b000a 0000             ADD [EAX], AL
+0x000b000c 0000             ADD [EAX], AL
+0x000b000e 0000             ADD [EAX], AL
+0x000b0010 0000             ADD [EAX], AL
+0x000b0012 0000             ADD [EAX], AL
+0x000b0014 0000             ADD [EAX], AL
+0x000b0016 0000             ADD [EAX], AL
+0x000b0018 0000             ADD [EAX], AL
+0x000b001a 0000             ADD [EAX], AL
+0x000b001c 0000             ADD [EAX], AL
+0x000b001e 0000             ADD [EAX], AL
+0x000b0020 0000             ADD [EAX], AL
+0x000b0022 0000             ADD [EAX], AL
+0x000b0024 0000             ADD [EAX], AL
+0x000b0026 0000             ADD [EAX], AL
+0x000b0028 0000             ADD [EAX], AL
+0x000b002a 0000             ADD [EAX], AL
+0x000b002c 0000             ADD [EAX], AL
+0x000b002e 0000             ADD [EAX], AL
+0x000b0030 0000             ADD [EAX], AL
+0x000b0032 0000             ADD [EAX], AL
+0x000b0034 0000             ADD [EAX], AL
+0x000b0036 0000             ADD [EAX], AL
+0x000b0038 0000             ADD [EAX], AL
+0x000b003a 0000             ADD [EAX], AL
+0x000b003c 0000             ADD [EAX], AL
+0x000b003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0xa0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x000a0000  6b 65 72 6e 65 6c 33 32 2e 64 6c 6c 00 00 00 00   kernel32.dll....
+0x000a0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000a0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000a0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x000a0000 6b65726e         IMUL ESP, [EBP+0x72], 0x6e
+0x000a0004 656c             INS BYTE [ES:EDI], DX
+0x000a0006 3332             XOR ESI, [EDX]
+0x000a0008 2e646c           INS BYTE [ES:EDI], DX
+0x000a000b 6c               INS BYTE [ES:EDI], DX
+0x000a000c 0000             ADD [EAX], AL
+0x000a000e 0000             ADD [EAX], AL
+0x000a0010 0000             ADD [EAX], AL
+0x000a0012 0000             ADD [EAX], AL
+0x000a0014 0000             ADD [EAX], AL
+0x000a0016 0000             ADD [EAX], AL
+0x000a0018 0000             ADD [EAX], AL
+0x000a001a 0000             ADD [EAX], AL
+0x000a001c 0000             ADD [EAX], AL
+0x000a001e 0000             ADD [EAX], AL
+0x000a0020 0000             ADD [EAX], AL
+0x000a0022 0000             ADD [EAX], AL
+0x000a0024 0000             ADD [EAX], AL
+0x000a0026 0000             ADD [EAX], AL
+0x000a0028 0000             ADD [EAX], AL
+0x000a002a 0000             ADD [EAX], AL
+0x000a002c 0000             ADD [EAX], AL
+0x000a002e 0000             ADD [EAX], AL
+0x000a0030 0000             ADD [EAX], AL
+0x000a0032 0000             ADD [EAX], AL
+0x000a0034 0000             ADD [EAX], AL
+0x000a0036 0000             ADD [EAX], AL
+0x000a0038 0000             ADD [EAX], AL
+0x000a003a 0000             ADD [EAX], AL
+0x000a003c 0000             ADD [EAX], AL
+0x000a003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0xd0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x000d0000  4d 65 73 73 61 67 65 42 6f 78 41 00 00 00 00 00   MessageBoxA.....
+0x000d0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000d0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000d0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x000d0000 4d               DEC EBP
+0x000d0001 657373           JAE 0xd0077
+0x000d0004 61               POPA
+0x000d0005 676542           INC EDX
+0x000d0008 6f               OUTS DX, DWORD [ESI]
+0x000d0009 7841             JS 0xd004c
+0x000d000b 0000             ADD [EAX], AL
+0x000d000d 0000             ADD [EAX], AL
+0x000d000f 0000             ADD [EAX], AL
+0x000d0011 0000             ADD [EAX], AL
+0x000d0013 0000             ADD [EAX], AL
+0x000d0015 0000             ADD [EAX], AL
+0x000d0017 0000             ADD [EAX], AL
+0x000d0019 0000             ADD [EAX], AL
+0x000d001b 0000             ADD [EAX], AL
+0x000d001d 0000             ADD [EAX], AL
+0x000d001f 0000             ADD [EAX], AL
+0x000d0021 0000             ADD [EAX], AL
+0x000d0023 0000             ADD [EAX], AL
+0x000d0025 0000             ADD [EAX], AL
+0x000d0027 0000             ADD [EAX], AL
+0x000d0029 0000             ADD [EAX], AL
+0x000d002b 0000             ADD [EAX], AL
+0x000d002d 0000             ADD [EAX], AL
+0x000d002f 0000             ADD [EAX], AL
+0x000d0031 0000             ADD [EAX], AL
+0x000d0033 0000             ADD [EAX], AL
+0x000d0035 0000             ADD [EAX], AL
+0x000d0037 0000             ADD [EAX], AL
+0x000d0039 0000             ADD [EAX], AL
+0x000d003b 0000             ADD [EAX], AL
+0x000d003d 0000             ADD [EAX], AL
+0x000d003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0xc0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x000c0000  53 6c 65 65 70 00 00 00 00 00 00 00 00 00 00 00   Sleep...........
+0x000c0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000c0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000c0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x000c0000 53               PUSH EBX
+0x000c0001 6c               INS BYTE [ES:EDI], DX
+0x000c0002 65657000         JO 0xc0006
+0x000c0006 0000             ADD [EAX], AL
+0x000c0008 0000             ADD [EAX], AL
+0x000c000a 0000             ADD [EAX], AL
+0x000c000c 0000             ADD [EAX], AL
+0x000c000e 0000             ADD [EAX], AL
+0x000c0010 0000             ADD [EAX], AL
+0x000c0012 0000             ADD [EAX], AL
+0x000c0014 0000             ADD [EAX], AL
+0x000c0016 0000             ADD [EAX], AL
+0x000c0018 0000             ADD [EAX], AL
+0x000c001a 0000             ADD [EAX], AL
+0x000c001c 0000             ADD [EAX], AL
+0x000c001e 0000             ADD [EAX], AL
+0x000c0020 0000             ADD [EAX], AL
+0x000c0022 0000             ADD [EAX], AL
+0x000c0024 0000             ADD [EAX], AL
+0x000c0026 0000             ADD [EAX], AL
+0x000c0028 0000             ADD [EAX], AL
+0x000c002a 0000             ADD [EAX], AL
+0x000c002c 0000             ADD [EAX], AL
+0x000c002e 0000             ADD [EAX], AL
+0x000c0030 0000             ADD [EAX], AL
+0x000c0032 0000             ADD [EAX], AL
+0x000c0034 0000             ADD [EAX], AL
+0x000c0036 0000             ADD [EAX], AL
+0x000c0038 0000             ADD [EAX], AL
+0x000c003a 0000             ADD [EAX], AL
+0x000c003c 0000             ADD [EAX], AL
+0x000c003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0xe0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x000e0000  43 72 65 61 74 65 50 72 6f 63 65 73 73 41 00 00   CreateProcessA..
+0x000e0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000e0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x000e0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x000e0000 43               INC EBX
+0x000e0001 7265             JB 0xe0068
+0x000e0003 61               POPA
+0x000e0004 7465             JZ 0xe006b
+0x000e0006 50               PUSH EAX
+0x000e0007 726f             JB 0xe0078
+0x000e0009 636573           ARPL [EBP+0x73], SP
+0x000e000c 7341             JAE 0xe004f
+0x000e000e 0000             ADD [EAX], AL
+0x000e0010 0000             ADD [EAX], AL
+0x000e0012 0000             ADD [EAX], AL
+0x000e0014 0000             ADD [EAX], AL
+0x000e0016 0000             ADD [EAX], AL
+0x000e0018 0000             ADD [EAX], AL
+0x000e001a 0000             ADD [EAX], AL
+0x000e001c 0000             ADD [EAX], AL
+0x000e001e 0000             ADD [EAX], AL
+0x000e0020 0000             ADD [EAX], AL
+0x000e0022 0000             ADD [EAX], AL
+0x000e0024 0000             ADD [EAX], AL
+0x000e0026 0000             ADD [EAX], AL
+0x000e0028 0000             ADD [EAX], AL
+0x000e002a 0000             ADD [EAX], AL
+0x000e002c 0000             ADD [EAX], AL
+0x000e002e 0000             ADD [EAX], AL
+0x000e0030 0000             ADD [EAX], AL
+0x000e0032 0000             ADD [EAX], AL
+0x000e0034 0000             ADD [EAX], AL
+0x000e0036 0000             ADD [EAX], AL
+0x000e0038 0000             ADD [EAX], AL
+0x000e003a 0000             ADD [EAX], AL
+0x000e003c 0000             ADD [EAX], AL
+0x000e003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0x170000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00170000  47 65 74 45 78 69 74 43 6f 64 65 50 72 6f 63 65   GetExitCodeProce
+0x00170010  73 73 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ss..............
+0x00170020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00170030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00170000 47               INC EDI
+0x00170001 657445           JZ 0x170049
+0x00170004 7869             JS 0x17006f
+0x00170006 7443             JZ 0x17004b
+0x00170008 6f               OUTS DX, DWORD [ESI]
+0x00170009 646550           PUSH EAX
+0x0017000c 726f             JB 0x17007d
+0x0017000e 636573           ARPL [EBP+0x73], SP
+0x00170011 7300             JAE 0x170013
+0x00170013 0000             ADD [EAX], AL
+0x00170015 0000             ADD [EAX], AL
+0x00170017 0000             ADD [EAX], AL
+0x00170019 0000             ADD [EAX], AL
+0x0017001b 0000             ADD [EAX], AL
+0x0017001d 0000             ADD [EAX], AL
+0x0017001f 0000             ADD [EAX], AL
+0x00170021 0000             ADD [EAX], AL
+0x00170023 0000             ADD [EAX], AL
+0x00170025 0000             ADD [EAX], AL
+0x00170027 0000             ADD [EAX], AL
+0x00170029 0000             ADD [EAX], AL
+0x0017002b 0000             ADD [EAX], AL
+0x0017002d 0000             ADD [EAX], AL
+0x0017002f 0000             ADD [EAX], AL
+0x00170031 0000             ADD [EAX], AL
+0x00170033 0000             ADD [EAX], AL
+0x00170035 0000             ADD [EAX], AL
+0x00170037 0000             ADD [EAX], AL
+0x00170039 0000             ADD [EAX], AL
+0x0017003b 0000             ADD [EAX], AL
+0x0017003d 0000             ADD [EAX], AL
+0x0017003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0x130000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00130000  45 78 69 74 54 68 72 65 61 64 00 00 00 00 00 00   ExitThread......
+0x00130010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00130020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00130030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00130000 45               INC EBP
+0x00130001 7869             JS 0x13006c
+0x00130003 7454             JZ 0x130059
+0x00130005 6872656164       PUSH DWORD 0x64616572
+0x0013000a 0000             ADD [EAX], AL
+0x0013000c 0000             ADD [EAX], AL
+0x0013000e 0000             ADD [EAX], AL
+0x00130010 0000             ADD [EAX], AL
+0x00130012 0000             ADD [EAX], AL
+0x00130014 0000             ADD [EAX], AL
+0x00130016 0000             ADD [EAX], AL
+0x00130018 0000             ADD [EAX], AL
+0x0013001a 0000             ADD [EAX], AL
+0x0013001c 0000             ADD [EAX], AL
+0x0013001e 0000             ADD [EAX], AL
+0x00130020 0000             ADD [EAX], AL
+0x00130022 0000             ADD [EAX], AL
+0x00130024 0000             ADD [EAX], AL
+0x00130026 0000             ADD [EAX], AL
+0x00130028 0000             ADD [EAX], AL
+0x0013002a 0000             ADD [EAX], AL
+0x0013002c 0000             ADD [EAX], AL
+0x0013002e 0000             ADD [EAX], AL
+0x00130030 0000             ADD [EAX], AL
+0x00130032 0000             ADD [EAX], AL
+0x00130034 0000             ADD [EAX], AL
+0x00130036 0000             ADD [EAX], AL
+0x00130038 0000             ADD [EAX], AL
+0x0013003a 0000             ADD [EAX], AL
+0x0013003c 0000             ADD [EAX], AL
+0x0013003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0x110000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00110000  43 72 65 61 74 65 4d 75 74 65 78 41 00 00 00 00   CreateMutexA....
+0x00110010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00110020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00110030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00110000 43               INC EBX
+0x00110001 7265             JB 0x110068
+0x00110003 61               POPA
+0x00110004 7465             JZ 0x11006b
+0x00110006 4d               DEC EBP
+0x00110007 7574             JNZ 0x11007d
+0x00110009 657841           JS 0x11004d
+0x0011000c 0000             ADD [EAX], AL
+0x0011000e 0000             ADD [EAX], AL
+0x00110010 0000             ADD [EAX], AL
+0x00110012 0000             ADD [EAX], AL
+0x00110014 0000             ADD [EAX], AL
+0x00110016 0000             ADD [EAX], AL
+0x00110018 0000             ADD [EAX], AL
+0x0011001a 0000             ADD [EAX], AL
+0x0011001c 0000             ADD [EAX], AL
+0x0011001e 0000             ADD [EAX], AL
+0x00110020 0000             ADD [EAX], AL
+0x00110022 0000             ADD [EAX], AL
+0x00110024 0000             ADD [EAX], AL
+0x00110026 0000             ADD [EAX], AL
+0x00110028 0000             ADD [EAX], AL
+0x0011002a 0000             ADD [EAX], AL
+0x0011002c 0000             ADD [EAX], AL
+0x0011002e 0000             ADD [EAX], AL
+0x00110030 0000             ADD [EAX], AL
+0x00110032 0000             ADD [EAX], AL
+0x00110034 0000             ADD [EAX], AL
+0x00110036 0000             ADD [EAX], AL
+0x00110038 0000             ADD [EAX], AL
+0x0011003a 0000             ADD [EAX], AL
+0x0011003c 0000             ADD [EAX], AL
+0x0011003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0x100000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00100000  53 65 74 4c 61 73 74 45 72 72 6f 72 00 00 00 00   SetLastError....
+0x00100010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00100020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00100030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00100000 53               PUSH EBX
+0x00100001 65744c           JZ 0x100050
+0x00100004 61               POPA
+0x00100005 7374             JAE 0x10007b
+0x00100007 45               INC EBP
+0x00100008 7272             JB 0x10007c
+0x0010000a 6f               OUTS DX, DWORD [ESI]
+0x0010000b 7200             JB 0x10000d
+0x0010000d 0000             ADD [EAX], AL
+0x0010000f 0000             ADD [EAX], AL
+0x00100011 0000             ADD [EAX], AL
+0x00100013 0000             ADD [EAX], AL
+0x00100015 0000             ADD [EAX], AL
+0x00100017 0000             ADD [EAX], AL
+0x00100019 0000             ADD [EAX], AL
+0x0010001b 0000             ADD [EAX], AL
+0x0010001d 0000             ADD [EAX], AL
+0x0010001f 0000             ADD [EAX], AL
+0x00100021 0000             ADD [EAX], AL
+0x00100023 0000             ADD [EAX], AL
+0x00100025 0000             ADD [EAX], AL
+0x00100027 0000             ADD [EAX], AL
+0x00100029 0000             ADD [EAX], AL
+0x0010002b 0000             ADD [EAX], AL
+0x0010002d 0000             ADD [EAX], AL
+0x0010002f 0000             ADD [EAX], AL
+0x00100031 0000             ADD [EAX], AL
+0x00100033 0000             ADD [EAX], AL
+0x00100035 0000             ADD [EAX], AL
+0x00100037 0000             ADD [EAX], AL
+0x00100039 0000             ADD [EAX], AL
+0x0010003b 0000             ADD [EAX], AL
+0x0010003d 0000             ADD [EAX], AL
+0x0010003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0x120000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00120000  43 6c 6f 73 65 48 61 6e 64 6c 65 00 00 00 00 00   CloseHandle.....
+0x00120010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00120020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00120030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00120000 43               INC EBX
+0x00120001 6c               INS BYTE [ES:EDI], DX
+0x00120002 6f               OUTS DX, DWORD [ESI]
+0x00120003 7365             JAE 0x12006a
+0x00120005 48               DEC EAX
+0x00120006 61               POPA
+0x00120007 6e               OUTS DX, BYTE [ESI]
+0x00120008 646c             INS BYTE [ES:EDI], DX
+0x0012000a 650000           ADD [GS:EAX], AL
+0x0012000d 0000             ADD [EAX], AL
+0x0012000f 0000             ADD [EAX], AL
+0x00120011 0000             ADD [EAX], AL
+0x00120013 0000             ADD [EAX], AL
+0x00120015 0000             ADD [EAX], AL
+0x00120017 0000             ADD [EAX], AL
+0x00120019 0000             ADD [EAX], AL
+0x0012001b 0000             ADD [EAX], AL
+0x0012001d 0000             ADD [EAX], AL
+0x0012001f 0000             ADD [EAX], AL
+0x00120021 0000             ADD [EAX], AL
+0x00120023 0000             ADD [EAX], AL
+0x00120025 0000             ADD [EAX], AL
+0x00120027 0000             ADD [EAX], AL
+0x00120029 0000             ADD [EAX], AL
+0x0012002b 0000             ADD [EAX], AL
+0x0012002d 0000             ADD [EAX], AL
+0x0012002f 0000             ADD [EAX], AL
+0x00120031 0000             ADD [EAX], AL
+0x00120033 0000             ADD [EAX], AL
+0x00120035 0000             ADD [EAX], AL
+0x00120037 0000             ADD [EAX], AL
+0x00120039 0000             ADD [EAX], AL
+0x0012003b 0000             ADD [EAX], AL
+0x0012003d 0000             ADD [EAX], AL
+0x0012003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0x150000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00150000  44 43 50 45 52 53 46 57 42 50 00 00 00 00 00 00   DCPERSFWBP......
+0x00150010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00150020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00150030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00150000 44               INC ESP
+0x00150001 43               INC EBX
+0x00150002 50               PUSH EAX
+0x00150003 45               INC EBP
+0x00150004 52               PUSH EDX
+0x00150005 53               PUSH EBX
+0x00150006 46               INC ESI
+0x00150007 57               PUSH EDI
+0x00150008 42               INC EDX
+0x00150009 50               PUSH EAX
+0x0015000a 0000             ADD [EAX], AL
+0x0015000c 0000             ADD [EAX], AL
+0x0015000e 0000             ADD [EAX], AL
+0x00150010 0000             ADD [EAX], AL
+0x00150012 0000             ADD [EAX], AL
+0x00150014 0000             ADD [EAX], AL
+0x00150016 0000             ADD [EAX], AL
+0x00150018 0000             ADD [EAX], AL
+0x0015001a 0000             ADD [EAX], AL
+0x0015001c 0000             ADD [EAX], AL
+0x0015001e 0000             ADD [EAX], AL
+0x00150020 0000             ADD [EAX], AL
+0x00150022 0000             ADD [EAX], AL
+0x00150024 0000             ADD [EAX], AL
+0x00150026 0000             ADD [EAX], AL
+0x00150028 0000             ADD [EAX], AL
+0x0015002a 0000             ADD [EAX], AL
+0x0015002c 0000             ADD [EAX], AL
+0x0015002e 0000             ADD [EAX], AL
+0x00150030 0000             ADD [EAX], AL
+0x00150032 0000             ADD [EAX], AL
+0x00150034 0000             ADD [EAX], AL
+0x00150036 0000             ADD [EAX], AL
+0x00150038 0000             ADD [EAX], AL
+0x0015003a 0000             ADD [EAX], AL
+0x0015003c 0000             ADD [EAX], AL
+0x0015003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0x140000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00140000  4f 70 65 6e 50 72 6f 63 65 73 73 00 00 00 00 00   OpenProcess.....
+0x00140010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00140020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00140030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00140000 4f               DEC EDI
+0x00140001 7065             JO 0x140068
+0x00140003 6e               OUTS DX, BYTE [ESI]
+0x00140004 50               PUSH EAX
+0x00140005 726f             JB 0x140076
+0x00140007 636573           ARPL [EBP+0x73], SP
+0x0014000a 7300             JAE 0x14000c
+0x0014000c 0000             ADD [EAX], AL
+0x0014000e 0000             ADD [EAX], AL
+0x00140010 0000             ADD [EAX], AL
+0x00140012 0000             ADD [EAX], AL
+0x00140014 0000             ADD [EAX], AL
+0x00140016 0000             ADD [EAX], AL
+0x00140018 0000             ADD [EAX], AL
+0x0014001a 0000             ADD [EAX], AL
+0x0014001c 0000             ADD [EAX], AL
+0x0014001e 0000             ADD [EAX], AL
+0x00140020 0000             ADD [EAX], AL
+0x00140022 0000             ADD [EAX], AL
+0x00140024 0000             ADD [EAX], AL
+0x00140026 0000             ADD [EAX], AL
+0x00140028 0000             ADD [EAX], AL
+0x0014002a 0000             ADD [EAX], AL
+0x0014002c 0000             ADD [EAX], AL
+0x0014002e 0000             ADD [EAX], AL
+0x00140030 0000             ADD [EAX], AL
+0x00140032 0000             ADD [EAX], AL
+0x00140034 0000             ADD [EAX], AL
+0x00140036 0000             ADD [EAX], AL
+0x00140038 0000             ADD [EAX], AL
+0x0014003a 0000             ADD [EAX], AL
+0x0014003c 0000             ADD [EAX], AL
+0x0014003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0x160000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00160000  54 65 72 6d 69 6e 61 74 65 50 72 6f 63 65 73 73   TerminateProcess
+0x00160010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00160020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00160030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00160000 54               PUSH ESP
+0x00160001 65726d           JB 0x160071
+0x00160004 696e6174655072   IMUL EBP, [ESI+0x61], 0x72506574
+0x0016000b 6f               OUTS DX, DWORD [ESI]
+0x0016000c 636573           ARPL [EBP+0x73], SP
+0x0016000f 7300             JAE 0x160011
+0x00160011 0000             ADD [EAX], AL
+0x00160013 0000             ADD [EAX], AL
+0x00160015 0000             ADD [EAX], AL
+0x00160017 0000             ADD [EAX], AL
+0x00160019 0000             ADD [EAX], AL
+0x0016001b 0000             ADD [EAX], AL
+0x0016001d 0000             ADD [EAX], AL
+0x0016001f 0000             ADD [EAX], AL
+0x00160021 0000             ADD [EAX], AL
+0x00160023 0000             ADD [EAX], AL
+0x00160025 0000             ADD [EAX], AL
+0x00160027 0000             ADD [EAX], AL
+0x00160029 0000             ADD [EAX], AL
+0x0016002b 0000             ADD [EAX], AL
+0x0016002d 0000             ADD [EAX], AL
+0x0016002f 0000             ADD [EAX], AL
+0x00160031 0000             ADD [EAX], AL
+0x00160033 0000             ADD [EAX], AL
+0x00160035 0000             ADD [EAX], AL
+0x00160037 0000             ADD [EAX], AL
+0x00160039 0000             ADD [EAX], AL
+0x0016003b 0000             ADD [EAX], AL
+0x0016003d 0000             ADD [EAX], AL
+0x0016003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0x190000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00190000  57 61 69 74 46 6f 72 53 69 6e 67 6c 65 4f 62 6a   WaitForSingleObj
+0x00190010  65 63 74 00 00 00 00 00 00 00 00 00 00 00 00 00   ect.............
+0x00190020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00190030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00190000 57               PUSH EDI
+0x00190001 61               POPA
+0x00190002 6974466f7253696e IMUL ESI, [ESI+EAX*2+0x6f], 0x6e695372
+0x0019000a 676c             INS BYTE [ES:DI], DX
+0x0019000c 654f             DEC EDI
+0x0019000e 626a65           BOUND EBP, [EDX+0x65]
+0x00190011 63740000         ARPL [EAX+EAX+0x0], SI
+0x00190015 0000             ADD [EAX], AL
+0x00190017 0000             ADD [EAX], AL
+0x00190019 0000             ADD [EAX], AL
+0x0019001b 0000             ADD [EAX], AL
+0x0019001d 0000             ADD [EAX], AL
+0x0019001f 0000             ADD [EAX], AL
+0x00190021 0000             ADD [EAX], AL
+0x00190023 0000             ADD [EAX], AL
+0x00190025 0000             ADD [EAX], AL
+0x00190027 0000             ADD [EAX], AL
+0x00190029 0000             ADD [EAX], AL
+0x0019002b 0000             ADD [EAX], AL
+0x0019002d 0000             ADD [EAX], AL
+0x0019002f 0000             ADD [EAX], AL
+0x00190031 0000             ADD [EAX], AL
+0x00190033 0000             ADD [EAX], AL
+0x00190035 0000             ADD [EAX], AL
+0x00190037 0000             ADD [EAX], AL
+0x00190039 0000             ADD [EAX], AL
+0x0019003b 0000             ADD [EAX], AL
+0x0019003d 0000             ADD [EAX], AL
+0x0019003f 00               DB 0x0
+
+Process: notepad.exe Pid: 1896 Address: 0x180000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x00180000  44 43 5f 4d 55 54 45 58 2d 4b 48 4e 45 57 30 36   DC_MUTEX-KHNEW06
+0x00180010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00180020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0x00180030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+
+0x00180000 44               INC ESP
+0x00180001 43               INC EBX
+0x00180002 5f               POP EDI
+0x00180003 4d               DEC EBP
+0x00180004 55               PUSH EBP
+0x00180005 54               PUSH ESP
+0x00180006 45               INC EBP
+0x00180007 58               POP EAX
+0x00180008 2d4b484e45       SUB EAX, 0x454e484b
+0x0018000d 57               PUSH EDI
+0x0018000e 3036             XOR [ESI], DH
+0x00180010 0000             ADD [EAX], AL
+0x00180012 0000             ADD [EAX], AL
+0x00180014 0000             ADD [EAX], AL
+0x00180016 0000             ADD [EAX], AL
+0x00180018 0000             ADD [EAX], AL
+0x0018001a 0000             ADD [EAX], AL
+0x0018001c 0000             ADD [EAX], AL
+0x0018001e 0000             ADD [EAX], AL
+0x00180020 0000             ADD [EAX], AL
+0x00180022 0000             ADD [EAX], AL
+0x00180024 0000             ADD [EAX], AL
+0x00180026 0000             ADD [EAX], AL
+0x00180028 0000             ADD [EAX], AL
+0x0018002a 0000             ADD [EAX], AL
+0x0018002c 0000             ADD [EAX], AL
+0x0018002e 0000             ADD [EAX], AL
+0x00180030 0000             ADD [EAX], AL
+0x00180032 0000             ADD [EAX], AL
+0x00180034 0000             ADD [EAX], AL
+0x00180036 0000             ADD [EAX], AL
+0x00180038 0000             ADD [EAX], AL
+0x0018003a 0000             ADD [EAX], AL
+0x0018003c 0000             ADD [EAX], AL
+0x0018003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0x1a0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x001a0000  43 3a 5c 55 73 65 72 73 5c 54 45 4b 44 45 46 7e   C:\Users\TEKDEF~
+0x001a0010  31 5c 41 70 70 44 61 74 61 5c 4c 6f 63 61 6c 5c   1\AppData\Local\
+0x001a0020  54 65 6d 70 5c 4d 53 44 43 53 43 5c 72 75 6e 64   Temp\MSDCSC\rund
+0x001a0030  64 6c 33 32 2e 65 78 65 00 00 00 00 00 00 00 00   dl32.exe........
+
+0x001a0000 43               INC EBX
+0x001a0001 3a5c5573         CMP BL, [EBP+EDX*2+0x73]
+0x001a0005 657273           JB 0x1a007b
+0x001a0008 5c               POP ESP
+0x001a0009 54               PUSH ESP
+0x001a000a 45               INC EBP
+0x001a000b 4b               DEC EBX
+0x001a000c 44               INC ESP
+0x001a000d 45               INC EBP
+0x001a000e 46               INC ESI
+0x001a000f 7e31             JLE 0x1a0042
+0x001a0011 5c               POP ESP
+0x001a0012 41               INC ECX
+0x001a0013 7070             JO 0x1a0085
+0x001a0015 44               INC ESP
+0x001a0016 61               POPA
+0x001a0017 7461             JZ 0x1a007a
+0x001a0019 5c               POP ESP
+0x001a001a 4c               DEC ESP
+0x001a001b 6f               OUTS DX, DWORD [ESI]
+0x001a001c 63616c           ARPL [ECX+0x6c], SP
+0x001a001f 5c               POP ESP
+0x001a0020 54               PUSH ESP
+0x001a0021 656d             INS DWORD [ES:EDI], DX
+0x001a0023 705c             JO 0x1a0081
+0x001a0025 4d               DEC EBP
+0x001a0026 53               PUSH EBX
+0x001a0027 44               INC ESP
+0x001a0028 43               INC EBX
+0x001a0029 53               PUSH EBX
+0x001a002a 43               INC EBX
+0x001a002b 5c               POP ESP
+0x001a002c 7275             JB 0x1a00a3
+0x001a002e 6e               OUTS DX, BYTE [ESI]
+0x001a002f 64646c           INS BYTE [ES:EDI], DX
+0x001a0032 3332             XOR ESI, [EDX]
+0x001a0034 2e657865         JS 0x1a009d ;NOT TAKEN
+0x001a0038 0000             ADD [EAX], AL
+0x001a003a 0000             ADD [EAX], AL
+0x001a003c 0000             ADD [EAX], AL
+0x001a003e 0000             ADD [EAX], AL
+
+Process: notepad.exe Pid: 1896 Address: 0x1c0000
+Vad Tag: VadS Protection: PAGE_EXECUTE_READWRITE
+Flags: CommitCharge: 1, MemCommit: 1, PrivateMemory: 1, Protection: 6
+
+0x001c0000  55 8b ec 83 c4 ac 53 56 57 8b 5d 08 8b 43 40 50   U.....SVW.]..C@P
+0x001c0010  8b 43 38 50 ff 13 50 ff 53 04 89 43 0c 8b 43 44   .C8P..P.S..C..CD
+0x001c0020  50 8b 43 3c 50 ff 13 50 ff 53 04 89 43 08 8b 43   P.C<P..P.S..C..C
+0x001c0030  54 50 8b 43 38 50 ff 13 50 ff 53 04 89 43 14 8b   TP.C8P..P.S..C..
+
+0x001c0000 55               PUSH EBP
+0x001c0001 8bec             MOV EBP, ESP
+0x001c0003 83c4ac           ADD ESP, -0x54
+0x001c0006 53               PUSH EBX
+0x001c0007 56               PUSH ESI
+0x001c0008 57               PUSH EDI
+0x001c0009 8b5d08           MOV EBX, [EBP+0x8]
+0x001c000c 8b4340           MOV EAX, [EBX+0x40]
+0x001c000f 50               PUSH EAX
+0x001c0010 8b4338           MOV EAX, [EBX+0x38]
+0x001c0013 50               PUSH EAX
+0x001c0014 ff13             CALL DWORD [EBX]
+0x001c0016 50               PUSH EAX
+0x001c0017 ff5304           CALL DWORD [EBX+0x4]
+0x001c001a 89430c           MOV [EBX+0xc], EAX
+0x001c001d 8b4344           MOV EAX, [EBX+0x44]
+0x001c0020 50               PUSH EAX
+0x001c0021 8b433c           MOV EAX, [EBX+0x3c]
+0x001c0024 50               PUSH EAX
+0x001c0025 ff13             CALL DWORD [EBX]
+0x001c0027 50               PUSH EAX
+0x001c0028 ff5304           CALL DWORD [EBX+0x4]
+0x001c002b 894308           MOV [EBX+0x8], EAX
+0x001c002e 8b4354           MOV EAX, [EBX+0x54]
+0x001c0031 50               PUSH EAX
+0x001c0032 8b4338           MOV EAX, [EBX+0x38]
+0x001c0035 50               PUSH EAX
+0x001c0036 ff13             CALL DWORD [EBX]
+0x001c0038 50               PUSH EAX
+0x001c0039 ff5304           CALL DWORD [EBX+0x4]
+0x001c003c 894314           MOV [EBX+0x14], EAX
+0x001c003f 8b               DB 0x8b
+

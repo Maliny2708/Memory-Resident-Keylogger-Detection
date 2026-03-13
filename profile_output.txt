@@ -1,0 +1,14 @@
+Volatility Foundation Volatility Framework 2.6
+INFO    : volatility.debug    : Determining profile based on KDBG search...
+          Suggested Profile(s) : Win7SP1x86_23418, Win7SP0x86, Win7SP1x86
+                     AS Layer1 : IA32PagedMemoryPae (Kernel AS)
+                     AS Layer2 : FileAddressSpace (C:\Users\malin\OneDrive\Documents\FINAL YEAR PROJECT\keylogger_system\data\raw\WIN-TTUMF6EI3O3-20140203-123134.raw)
+                      PAE type : PAE
+                           DTB : 0x185000L
+                          KDBG : 0x82968c28L
+          Number of Processors : 1
+     Image Type (Service Pack) : 1
+                KPCR for CPU 0 : 0x82969c00L
+             KUSER_SHARED_DATA : 0xffdf0000L
+           Image date and time : 2014-02-03 12:31:36 UTC+0000
+     Image local date and time : 2014-02-03 07:31:36 -0500

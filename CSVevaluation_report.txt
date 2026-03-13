@@ -1,0 +1,17 @@
+
+[CNN] Malicious (0.50)
+[LSTM] Malicious (0.52)
+
+--- Evaluation Summary ---
+
+===== CNN Evaluation =====
+           1: precision=1.00  recall=1.00  f1-score=1.00  support=2.00
+   macro avg: precision=1.00  recall=1.00  f1-score=1.00  support=2.00
+weighted avg: precision=1.00  recall=1.00  f1-score=1.00  support=2.00
+
+===== LSTM Evaluation =====
+           0: precision=0.00  recall=0.00  f1-score=0.00  support=2.00
+           1: precision=0.00  recall=0.00  f1-score=0.00  support=0.00
+   macro avg: precision=0.00  recall=0.00  f1-score=0.00  support=2.00
+weighted avg: precision=0.00  recall=0.00  f1-score=0.00  support=2.00
+
